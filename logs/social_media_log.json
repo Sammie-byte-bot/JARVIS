@@ -1,0 +1,85 @@
+[
+  {
+    "timestamp": "2026-04-08 16:56:05",
+    "platform": "facebook",
+    "action": "post_text",
+    "result": "success",
+    "details": {
+      "post_id": "1113418588514144_122103879590852628"
+    }
+  },
+  {
+    "timestamp": "2026-04-08 16:59:52",
+    "platform": "facebook",
+    "action": "post_text",
+    "result": "success",
+    "details": {
+      "post_id": "1113418588514144_122103880118852628"
+    }
+  },
+  {
+    "timestamp": "2026-04-08 17:44:28",
+    "platform": "youtube",
+    "action": "channel_info",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-08 17:44:51",
+    "platform": "youtube",
+    "action": "channel_info",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-08 17:45:56",
+    "platform": "youtube",
+    "action": "channel_info",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-08 17:46:37",
+    "platform": "youtube",
+    "action": "channel_info",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-08 18:02:30",
+    "platform": "facebook",
+    "action": "post_video",
+    "result": "success",
+    "details": {
+      "file": "brotherhood.mp4"
+    }
+  },
+  {
+    "timestamp": "2026-04-08 18:05:28",
+    "platform": "youtube",
+    "action": "channel_info",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-08 23:57:27",
+    "platform": "youtube",
+    "action": "channel_info",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-12 22:05:17",
+    "platform": "youtube",
+    "action": "channel_info",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-05-04 10:22:17",
+    "platform": "youtube",
+    "action": "channel_info",
+    "result": "success",
+    "details": {}
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "text": "[Memory] \u26a0\ufe0f Stage1 check failed: 429 You exceeded your current quota, pleasse check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit.\r\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\r\nPlease retry in 1.580489667s. [links {\r\n  description: \"Learn more about Gemini API quotas\"\r\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\r\n}\r\n, violations {\r\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\r\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\r\n  quota_dimensions {\r\n    key: \"model\"\r\n    value: \"gemini-2.5-flash-lite\"\r\n  }\r\n  quota_dimensions {\r\n    key: \"location\"\r\n    value: \"global\"\r\n  }\r\n  quota_value: 20\r\n}\r\n, retry_delay {\r\n  seconds: 1\r\n}\r\n]\r\n",
+    "source": "auto",
+    "timestamp": "2026-03-31 03:55:38",
+    "preview": "[Memory] \u26a0\ufe0f Stage1 check failed: 429 You exceeded your current quota, pleasse ch"
+  },
+  {
+    "text": "Traceback (most recent call last):\r\n  File \"C:\\Users\\munya\\Downloads\\Mark-XXXV-main\\main.py\", line 39, in <module>\r\n    from actions.news_briefing     import news_briefing\r\nImportError: cannot import name 'news_briefing' from 'actions.news_briefing' (C:\\Users\\munya\\Downloads\\Mark-XXXV-main\\actions\\news_briefing.py)       \r\nPS C:\\Users\\munya\\Downloads\\Mark-XXXV-main> ",
+    "source": "manual",
+    "timestamp": "2026-03-31 03:53:44",
+    "preview": "Traceback (most recent call last):\r   File \"C:\\Users\\munya\\Downloads\\Mark-XXXV-m"
+  }
+]

@@ -1,0 +1,36 @@
+{
+    "_comment": "Finalised for your Firebase project. All field names confirmed.",
+
+    "collections": {
+        "orders":   "orders",
+        "users":    "users",
+        "products": "products"
+    },
+
+    "fields": {
+        "order_status":   "status",
+        "order_total":    "total",
+        "order_date":     "createdAt",
+        "order_customer": "fullName",
+        "order_email":    "email",
+        "order_items":    "items",
+
+        "product_name":   "name",
+        "product_stock":  "stock",
+        "product_price":  "price",
+
+        "user_created":   "createdAt",
+        "user_name":      "name",
+        "user_email":     "email"
+    },
+
+    "low_stock_threshold": 5,
+
+    "order_statuses": {
+        "new":        ["pending"],
+        "processing": ["processing"],
+        "shipped":    ["shipped"],
+        "delivered":  ["delivered"],
+        "cancelled":  ["cancelled"]
+    }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "job_id": "6faca968",
+    "label": "Daily tiktok post at 17:00",
+    "platform": "tiktok",
+    "result": "Please provide a file_path (video) for TikTok.",
+    "ran_at": "2026-04-08 17:00:20"
+  },
+  {
+    "job_id": "c57e46e8",
+    "label": "Web Store Daily Post",
+    "platform": "tiktok",
+    "result": "Please provide a file_path (video) for TikTok.",
+    "ran_at": "2026-04-08 17:00:20"
+  }
+]

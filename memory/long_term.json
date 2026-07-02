@@ -1,0 +1,138 @@
+{
+  "identity": {
+    "name": {
+      "value": "Samuel",
+      "updated": "2026-05-12"
+    },
+    "language": {
+      "value": "English",
+      "updated": "2026-03-31"
+    },
+    "job": {
+      "value": "web development and programming",
+      "updated": "2026-04-12"
+    },
+    "city": {
+      "value": "None",
+      "updated": "2026-05-12"
+    },
+    "email": {
+      "value": "munyambusamuel72@gmail.com",
+      "updated": "2026-04-02"
+    },
+    "birthday": {
+      "value": "June 12",
+      "updated": "2026-04-06"
+    }
+  },
+  "preferences": {
+    "passions": {
+      "value": "web development and programming",
+      "updated": "2026-03-29"
+    },
+    "favorite_food": {
+      "value": "No specific food mentioned",
+      "updated": "2026-04-07"
+    }
+  },
+  "projects": {
+    "current_project": {
+      "value": "The LMS for Kairi St Marys Academy",
+      "updated": "2026-05-12"
+    },
+    "Vurugu Fight Night": {
+      "value": "None",
+      "updated": "2026-05-12"
+    },
+    "kairi_st_marys_academy_lms": {
+      "value": "LMS for Kairi St Marys Academy",
+      "updated": "2026-05-04"
+    },
+    "Current Project": {
+      "value": "Kairi St Marys Academy Lms",
+      "updated": "2026-05-12"
+    },
+    "LMS for Kairi St Marys Academy": {
+      "value": "current project",
+      "updated": "2026-05-12"
+    }
+  },
+  "relationships": {
+    "relationship_status": {
+      "value": "single",
+      "updated": "2026-03-31"
+    },
+    "partner_name": {
+      "value": "Unknown",
+      "updated": "2026-04-08"
+    },
+    "friends": {
+      "value": "Emily",
+      "updated": "2026-04-01"
+    },
+    "Majembe": {
+      "value": "Person from Kenya",
+      "updated": "2026-04-06"
+    },
+    "Majembe_relationship": {
+      "value": "hero",
+      "updated": "2026-04-06"
+    },
+    "friend_name": {
+      "value": "Emily",
+      "updated": "2026-04-07"
+    },
+    "Milka": {
+      "value": "meeting scheduled",
+      "updated": "2026-04-12"
+    },
+    "friend_names": {
+      "value": "Emily",
+      "updated": "2026-05-12"
+    },
+    "meeting_participants": {
+      "value": "Milka",
+      "updated": "2026-05-12"
+    }
+  },
+  "wishes": {
+    "travel_goal": {
+      "value": "Unknown",
+      "updated": "2026-04-07"
+    },
+    "car_goal": {
+      "value": "BMW",
+      "updated": "2026-05-12"
+    },
+    "BMW": {
+      "value": "car to buy",
+      "updated": "2026-04-12"
+    }
+  },
+  "notes": {
+    "schedule_today": {
+      "value": "'Task' at 14:00, 'Mentorship session' at 14:00, and 'Meeting with Milka' at 15:00",
+      "updated": "2026-04-01"
+    },
+    "habit": {
+      "value": "Discuss things further later",
+      "updated": "2026-05-12"
+    },
+    "birthday": {
+      "value": "June 12th",
+      "updated": "2026-04-07"
+    },
+    "marital_status": {
+      "value": "single",
+      "updated": "2026-04-07"
+    },
+    "schedule": {
+      "value": "Task, Mentorship sessions at 2 PM, Meeting with Milka",
+      "updated": "2026-04-12"
+    },
+    "battery_level": {
+      "value": "14%",
+      "updated": "2026-05-04"
+    }
+  }
+}

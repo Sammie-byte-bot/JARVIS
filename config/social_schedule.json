@@ -1,0 +1,68 @@
+[
+  {
+    "id": "e08387e2",
+    "platform": "instagram",
+    "action": "post",
+    "time": "09:00",
+    "days": [
+      "daily"
+    ],
+    "content": {
+      "text": "",
+      "file_path": "",
+      "topic": "",
+      "language": "bilingual",
+      "title": "",
+      "tags": []
+    },
+    "enabled": true,
+    "last_run": null,
+    "run_count": 0,
+    "label": "Web Dev Daily Posts",
+    "created": "2026-04-07 22:13:49"
+  },
+  {
+    "id": "6faca968",
+    "platform": "tiktok",
+    "action": "post",
+    "time": "17:00",
+    "days": [
+      "daily"
+    ],
+    "content": {
+      "text": "WAKE UP, SHOPAHOLICS! 🛍️👀 Our e-commerce webstore is loaded with the hottest products in town! 💥 From trendy fashion to sleek gadgets, we've got you covered! 🛍️ What's on your wishlist? Let us know in the comments! 💬 Follow for more! 🔥\n\n---\n\nMambo, wafanyabiashara! 🛍️👀 Mtandaoni kwetu, tunauzo wa kisasa! 💥 Kutoka mavazi mapya ya kifahari hadi vifaa vya kiteknolojia, tunakidhi mahitaji yako yote! 🛍️ Kile ambacho kiko kwenye orodha yako ya unanunua? Andika chini katika maoni! 💬 Follow for more! 🔥\n\n#eCommerce #OnlineShopping #Webstore #ShoppingSpree #TrendingProducts #FashionFrenzy #GadgetsGalore #ShopTillYouDrop #DigitalMarketplace #EastAfricaOnline",
+      "file_path": "",
+      "topic": "e-commerce webstore products",
+      "language": "bilingual",
+      "title": "",
+      "tags": []
+    },
+    "enabled": true,
+    "last_run": "2026-04-08 17:00:20",
+    "run_count": 1,
+    "label": "Daily tiktok post at 17:00",
+    "created": "2026-04-07 22:50:28"
+  },
+  {
+    "id": "c57e46e8",
+    "platform": "tiktok",
+    "action": "post",
+    "time": "17:00",
+    "days": [
+      "daily"
+    ],
+    "content": {
+      "text": "AI-generated caption about web store",
+      "file_path": "",
+      "topic": "web store",
+      "language": "bilingual",
+      "title": "",
+      "tags": []
+    },
+    "enabled": true,
+    "last_run": "2026-04-08 17:00:20",
+    "run_count": 1,
+    "label": "Web Store Daily Post",
+    "created": "2026-04-07 22:52:16"
+  }
+]
